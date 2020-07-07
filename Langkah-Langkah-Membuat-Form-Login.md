@@ -112,6 +112,7 @@ Klik Ok, maka akan tetap berada di halaman login.
 
 1.Buka file project buku-alamat tersebut, kemudian klik kanan pilih gitbash here.
 2.kemudian akan muncul tampilan dari cmd gitbash, ketikan perintah berikut :
+
 **git init**
 
 ![git init](https://user-images.githubusercontent.com/62318055/86801985-c58ded00-c09e-11ea-91e6-445141d84e90.PNG)
