@@ -106,7 +106,7 @@ Kemudian klik login dengan username sesuai pada data Mysql sedangkan password sa
 
 ![salah2](https://user-images.githubusercontent.com/62318055/86802027-d0488200-c09e-11ea-9305-cef08aa2594b.PNG)
 
-Klik Ok, maka akan tetap berada di halaman login.
+Klik Ok, maka akan tetap berada di halaman login dan mengulangi login dengan memasukkan username dan password sampai benar.
 
 ![log](https://user-images.githubusercontent.com/62318055/86990566-10a31f80-c1c7-11ea-8424-5df70346f797.PNG)
 
