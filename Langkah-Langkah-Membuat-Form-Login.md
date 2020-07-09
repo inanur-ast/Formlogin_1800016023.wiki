@@ -6,7 +6,7 @@
 
 2.Kemudian, setelah file di download. Extract file hasil download, letakkan di document root web yang akan dibuat (misal: htdocs di XAMPP jika menggunakan windows).
 
-3.Setelah itu, test codeigniter dengan membuka browser localhost:8080 atau https://localhost/nama_folder(https://localhost/ci).
+3.Setelah itu, test codeigniter dengan membuka browser localhost:8080 atau https://localhost/nama_folder (https://localhost/ci).
 
 ## MEMBUAT FORM LOGIN
 
