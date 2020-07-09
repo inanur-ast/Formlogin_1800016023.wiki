@@ -96,6 +96,8 @@ Kemudian klik login maka akan diredirect e halaman home.
 
 Lalu untuk keluar dari home klik tombol logout, setelah klik tombol logout maka akan diredirect ke halaman login sesuai dengan fungsi logout pada file controller/login.php.
 
+![log](https://user-images.githubusercontent.com/62318055/86990566-10a31f80-c1c7-11ea-8424-5df70346f797.PNG)
+
 Tampilan form login saat data username dan password yang dimasukkan salah/tidak sesuai dengan data Mysql maka akan ditampilkan pesan alert “username dan password salah !” dan akan tetap berada di halaman login.
 
 ![salah1](https://user-images.githubusercontent.com/62318055/86802024-cfafeb80-c09e-11ea-95c2-62096fe0ca2d.PNG)
@@ -106,6 +108,7 @@ Kemudian klik login dengan username sesuai pada data Mysql sedangkan password sa
 
 Klik Ok, maka akan tetap berada di halaman login.
 
+![log](https://user-images.githubusercontent.com/62318055/86990566-10a31f80-c1c7-11ea-8424-5df70346f797.PNG)
 
 
 ## Cara Upload Project buku-alamat ke github
