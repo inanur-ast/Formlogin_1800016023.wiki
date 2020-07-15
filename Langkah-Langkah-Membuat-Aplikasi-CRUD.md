@@ -192,9 +192,12 @@
      saat login username dan password yang digunakan adalah database yang telah dibuat pada mysql tugas form login sebelumnya. apabila username dan 
      password salah tidak bisa masuk ke halaman tampilan daftar user apabila berhasil maka login akan di redirect ke halaman tampilan daftar user
      
+     ![log](https://user-images.githubusercontent.com/62318055/87506272-19976380-c695-11ea-93f8-f8f837445152.PNG)
+
      Hasil tampilan setelah berhasil login akan di redirect ke halaman tampilan daftar user.
 
-    
+     ![tampil](https://user-images.githubusercontent.com/62318055/87506276-1bf9bd80-c695-11ea-91bb-7dc551154a0d.PNG)
+
 
 ***
 
