@@ -183,6 +183,19 @@
    ![oke](https://user-images.githubusercontent.com/62318055/87455689-07370e80-c630-11ea-96d9-560cd25a2fa9.PNG)
 
 
+    Langkah selanjutnya, untuk menggabungkan dengan form login yang telah di kerjakan kemarin, setelah login berhasil, akan membuka halaman tampilan 
+    daftar user. Pada controller/login.php setting bagian function **aksi_login** yang sebelumnya saat berhasil login akan diredirect ke halaman home
+    **(v_admin.php)** ganti dengan rdirect ke tampilan daftar user **(crud.php)**
+
+    ![aksi](https://user-images.githubusercontent.com/62318055/87505506-37fc5f80-c693-11ea-9034-cb640926040c.PNG)
+
+     saat login username dan password yang digunakan adalah database yang telah dibuat pada mysql tugas form login sebelumnya. apabila username dan 
+     password salah tidak bisa masuk ke halaman tampilan daftar user apabila berhasil maka login akan di redirect ke halaman tampilan daftar user
+     
+     Hasil tampilan setelah berhasil login akan di redirect ke halaman tampilan daftar user.
+
+    
+
 ***
 
 ***
