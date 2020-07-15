@@ -198,7 +198,17 @@
 
      ![tampil](https://user-images.githubusercontent.com/62318055/87506276-1bf9bd80-c695-11ea-91bb-7dc551154a0d.PNG)
 
+### PUSH TUGAS MEMBUAT APLIKASI CRUD (TAMPILAN DAFTAR USER) KE GITHUB
 
+    Dengan perintah :
+    1. git init
+    2. git add . 
+    3. git commit -m "aplikasi_crud"
+    4. git remote add origin https://github.com/inanur-ast/Formlogin_1800016023.git
+    5. git push -u origin master
+
+    git remote add origin https://github.com/inanur-ast/Formlogin_1800016023.git
+    
 ***
 
 ***
