@@ -206,9 +206,7 @@
     3. git commit -m "aplikasi_crud"
     4. git remote add origin https://github.com/inanur-ast/Formlogin_1800016023.git
     5. git push -u origin master
+    6. git remote add origin https://github.com/inanur-ast/Formlogin_1800016023.git
 
-    git remote add origin https://github.com/inanur-ast/Formlogin_1800016023.git
-    
-***
 
-***
+![git](https://user-images.githubusercontent.com/62318055/87506751-45671900-c696-11ea-8dd5-4ce49f04d1d1.PNG)
